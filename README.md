@@ -30,6 +30,9 @@ Automotive engineer with 8+ years of experience in testing,CAE structural durabi
 | **Automation** | Python scripting for CAE workflows |
 | **CFD** | Back pressure calculation & Temperature parameters |
 | **FSI** | Two way FSI for flap deformation based on CFD Flow |
+| **FMI** | Black box model creation in Amesim |
+| **CAE Correlations** | Primarily doing testing Vs Simulation correlations and updating boundary conditions |
+| **Strain gauge measurements** | Using DEWE 43A TML strain gauge measuring experimental stress , Capable of solving wheastone bridge |
 
 ## Publication
 

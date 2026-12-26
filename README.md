@@ -10,7 +10,7 @@
 
 ## About me
 
-Automotive engineer with 8+ years of experience in testing, structural durability, vibration and system simulation, CFD, FSI. MTech in Automotive Electronics from BITS Pilani (WILP).
+Automotive engineer with 8+ years of experience in testing,CAE structural durability, vibration and system simulation, CFD, FSI. MTech in Automotive Electronics from BITS Pilani (WILP).
 
 ## Toolbox
 

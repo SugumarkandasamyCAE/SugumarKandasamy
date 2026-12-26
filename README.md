@@ -1,4 +1,4 @@
-# Sugumar Kandasamy
+# Sugumar K
 
 ### CAE Engineer · FEA · 1D Simulation · Automation · CFD · FSI · MAXWELL · Simulink  
 
